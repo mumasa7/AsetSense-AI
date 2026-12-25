@@ -1,0 +1,12 @@
+[project]
+name = "asetsense-ai-backend"
+version = "1.0.0"
+description = "Backend FastAPI & 5 Modul Agen Cerdas untuk AsetSense AI (Manajemen Aset & BMN)"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.110.0",
+    "uvicorn>=0.29.0",
+    "pydantic>=2.6.0",
+    "pandas>=2.2.0",
+    "numpy>=1.26.0",
+]
